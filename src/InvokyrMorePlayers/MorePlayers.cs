@@ -15,12 +15,13 @@ namespace InvokyrMorePlayers
     /// <summary>
     /// Raises the player limit (vanilla 6). The limit lives in several places: Mirror's maxConnections, the game's
     /// <c>VhsNetworkManager.MaxPlayers</c>, the Steam lobby's member limit and the lobby browser's player-count filter.
-    /// Players past the sixth then need a player index, a character and a spawn point; the game has 6 indices, 8
+    /// Players past the sixth then need a player index, a character and a spawn point; the game has 6 indices, 13
     /// characters and 6 spawn points, so the extra players reuse them.
     /// </summary>
     internal static class MorePlayers
     {
-        private const int CharacterCount = 8;
+        /// <summary>Red (0) .. Lily (7), plus John..Anna (8..12) from the 2026-12-03 update.</summary>
+        private const int CharacterCount = 13;
 
         private static int Cap => Math.Max(Slots.VanillaMax, Plugin.MaxPlayers.Value);
 

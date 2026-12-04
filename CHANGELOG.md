@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3
+- Count the five characters added in the 2026-12-03 game update (13 in total), so extra players are spread across all of them.
+
 ## 0.1.2
 - Fix the game crashing on launch: no longer patches `VhsNetworkManager.Awake` (the patch crashed inside IL2CPP). The limit is still raised every half second.
 
